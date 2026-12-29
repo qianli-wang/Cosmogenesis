@@ -1,0 +1,26 @@
+[project]
+name = "cosmogenesis"
+version = "0.5.0"
+description = "Evidence-driven emergent Pi agent harness"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+emergent = "emergent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["emergent*"]
+
+[tool.setuptools.package-data]
+emergent = ["py.typed", "pi/*.ts"]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
