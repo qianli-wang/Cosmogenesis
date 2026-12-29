@@ -98,15 +98,3 @@ New evidence can trigger an independent review before the loop reaches **4Q**. B
 SQLite is the source of truth. By default, `emergent-records/emergent.db` stores interactions, loops, runs, results, evidence dependencies, workpapers, gaps, material changes, review opportunities, reactions, events, and memories. Use `--records` to choose a different directory.
 
 Each interaction has its own export directory. The runtime can regenerate `state.json`, `events.json`, `result.json`, `memory.json`, and `MEMORY.md` from SQLite. Large raw outputs stay in separate files.
-
-## Tests
-
-```bash
-uv run --group dev pytest -q
-```
-
-The tests run without a live model, network access, or API credentials. They cover material changes, independent reviews, result reuse, workpaper recovery and invalidation, multiple results, wakeups, final validation, crash recovery, subprocess behavior, and incremental memory updates.
-
-## Limitations
-
-The runtime can check versions, references, normalized duplicates, and work estimates. It relies on material providers and loops to identify the affected judgments, declare dependencies, and report work accurately. It cannot infer every semantic relationship from prose. An independent review can surface a different interpretation, but it cannot guarantee a better answer.
