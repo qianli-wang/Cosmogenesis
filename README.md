@@ -1,5 +1,7 @@
 <h1 align="center">Cosmogenesis</h1>
 
+<p align="center">Cosmogenesis is the first general-purpose agent harness in which <strong>a swarm can emerge naturally from a single loop</strong>, driven solely by changes in the environment and the state of independent exploration&mdash;no agent has to assemble a team.</p>
+
 <p align="center">
   <a href="https://raw.githubusercontent.com/qianli-wang/Cosmogenesis/main/assets/cosmogenesis.mp4" title="Download the film with sound"><img src="assets/cosmogenesis.png" width="54%" alt="Cosmogenesis poster with a golden ring and a fleet of spacecraft above Earth"></a>
   <a href="https://raw.githubusercontent.com/qianli-wang/Cosmogenesis/main/assets/cosmogenesis.mp4" title="Download the film with sound"><img src="assets/cosmogenesis-preview.webp" width="43.2%" alt="Animated preview showing how agents find a new route to Earth after the Moon blocks a signal"></a>
